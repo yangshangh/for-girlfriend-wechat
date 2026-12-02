@@ -1,0 +1,11 @@
+{
+    "app_id": "填写微信测试号或公众号的 AppID",
+    "app_secret": "填写 AppSecret",
+    "template_id": "填写模板 ID",
+    "user": ["填写接收人的 OpenID"],
+    "province": "山东",
+    "city": "济南",
+    "love_date": "2020-01-01",
+    "birthday1": {"name": "小明", "birthday": "2000-06-15"},
+    "birthday2": {"name": "小红", "birthday": "r2000-12-30"}
+}
